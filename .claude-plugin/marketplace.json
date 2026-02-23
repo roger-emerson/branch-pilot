@@ -1,0 +1,15 @@
+{
+  "name": "roger-emerson-branch-pilot",
+  "description": "Full branch lifecycle management from creation through deployment",
+  "owner": {
+    "name": "Roger Emerson"
+  },
+  "plugins": [
+    {
+      "name": "branch-pilot",
+      "version": "1.0.0",
+      "description": "Manage the full branch lifecycle from creation through deployment, tying all workflow plugins together",
+      "source": "./"
+    }
+  ]
+}

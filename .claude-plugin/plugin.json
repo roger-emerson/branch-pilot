@@ -1,0 +1,22 @@
+{
+  "name": "branch-pilot",
+  "version": "1.0.0",
+  "description": "Manage the full branch lifecycle from creation through deployment, tying all workflow plugins together",
+  "author": {
+    "name": "Roger Emerson",
+    "email": "roger@nupraxus.dev"
+  },
+  "homepage": "https://github.com/roger-emerson/branch-pilot",
+  "repository": "https://github.com/roger-emerson/branch-pilot",
+  "keywords": [
+    "git",
+    "branch",
+    "workflow",
+    "lifecycle",
+    "deployment",
+    "orchestrator",
+    "ci-cd",
+    "github"
+  ],
+  "license": "MIT"
+}
